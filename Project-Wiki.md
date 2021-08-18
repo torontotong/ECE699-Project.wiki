@@ -11,14 +11,18 @@ git clone –recursive https://github.com/apache/tvm tvm
     dev zlib1g-dev build-essential cmake libedit-dev libxml2-dev
 
 **1.3 Development Environment Setup**
-
 - Install Cmake Tool
     sudo apt install cmake
+
 - Install LLVM
     wget https://apt.llvm.org/llvm.sh
+
     chmod +x llvm.sh
+
     sudo ./llvm.sh 12 - For install llvm on PC
+
     sudo ./llvm.sh 10 - For install llvm on DE10-PRO
+
 
 
 **1.4 Tools For VTA and VTA Simulator and Chisel**
